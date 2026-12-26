@@ -1,4 +1,6 @@
-# UniSecStatic
+# tprt_tools
+
+> I found out that frontier models are capable of oneshotting such tool, it might be the time to stop gatekeeping it.
 
 Static unpacker for Tencent ACE packer/encryption on Android.
 
